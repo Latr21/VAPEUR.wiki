@@ -2,5 +2,5 @@
 - [Diagramme C4](https://github.com/Latr21/VAPEUR/wiki/Diagramme-C4)
 - [Diagramme de classe](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-classe)
 - [Diagramme Entité-Relation](https://github.com/Latr21/VAPEUR/wiki/Diagramme-Entit%C3%A9%E2%80%90Relation)
-- [Diagrammes de Séquences](#)
+- [Diagrammes de Séquences](https://github.com/Latr21/VAPEUR/wiki/Diagrammes-de-S%C3%A9quences)
 - [Diagrammes d'activités](https://github.com/Latr21/VAPEUR/wiki/Diagrammes-d'activit%C3%A9)
