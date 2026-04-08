@@ -2,4 +2,4 @@
 - [Consultation du catalogue](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-S%C3%A9quence-%E2%80%90-Consultation-du-catalogue)
 - [Publication d'un avis](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-S%C3%A9quencque-%E2%80%90-Publication-d'un-avis)
 -  [Visualiser la fiche détaillée d'un jeu](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-S%C3%A9quence-%E2%80%90-Visualiser-la-fiche-d%C3%A9taill%C3%A9e-d'un-jeu)
-- [Voir sa bibliothèque](https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/diagramme%20de%20s%C3%A9quence/acces_bibliotheque.svg)
+- [Voir sa bibliothèque](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-S%C3%A9quence-%E2%80%90-Visualiser-sa-biblioth%C3%A8que-personnelle)
