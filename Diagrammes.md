@@ -1,3 +1,6 @@
-- [Diagrammes de Cas d'utilisation](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-Cas-d'Utilisation)
-- [Diagrammes de Classe](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-classe)
+- [Diagramme de Cas d'Utilisation](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-Cas-d'Utilisation)
+- [Diagramme C4](https://github.com/Latr21/VAPEUR/wiki/Diagramme-C4)
+- [Diagramme de classe](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-classe)
 - [Diagramme Entité-Relation](https://github.com/Latr21/VAPEUR/wiki/Diagramme-Entit%C3%A9%E2%80%90Relation)
+- [Diagrammes de Séquences](#)
+- [Diagrammes d'activités](https://github.com/Latr21/VAPEUR/wiki/Diagrammes-d'activit%C3%A9)
