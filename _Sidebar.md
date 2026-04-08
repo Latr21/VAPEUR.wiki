@@ -6,5 +6,3 @@
 - [5. Acteurs et parties prenantes](https://github.com/Latr21/VAPEUR/wiki/5.-Acteurs-et-Parties-prenantes)
 - [6. Outils et protocoles](https://github.com/Latr21/VAPEUR/wiki/6.-Outils-et-Protocoles)
 
-- [Diagrammes](https://github.com/Latr21/VAPEUR/wiki/Diagrammes) 
-
