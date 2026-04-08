@@ -1,8 +1,5 @@
-# Acheter un nouveau jeu
-
-[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/Diagramme_de_sequence_acheter_un_jeu.svg]]
-
-# Accéder à la bibliothèque
-
-[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/acces_bibliotheque.svg]]
-
+- [Achat d'un nouveau jeu](https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/diagramme%20de%20s%C3%A9quence/Diagramme_Sequence_Achat_Jeu.svg)
+- [Consultation du catalogue](https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/diagramme%20de%20s%C3%A9quence/Diagramme_Sequence_Consultation_Catalogue.svg)
+- [Publication d'un avis](https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/diagramme%20de%20s%C3%A9quence/Diagramme_Sequence_Publication_Avis.svg)
+-  [Visualiser la fiche détaillée d'un jeu](https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/diagramme%20de%20s%C3%A9quence/FicheDetailleeJeu%201.svg)
+- [Voir sa bibliothèque](https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/diagramme%20de%20s%C3%A9quence/acces_bibliotheque.svg)
