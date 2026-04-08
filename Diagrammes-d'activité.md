@@ -1,3 +1,3 @@
-- [Onboarding Utilisateur](https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/Diagramme_Activite_Onboarding_Utilisateur.svg)
+- [Onboarding Utilisateur](https://github.com/Latr21/VAPEUR/wiki/Diagramme-d'Activit%C3%A9-%E2%80%90-Onboarding-Utilisateur)
 - [Ajout d'un nouveau jeu](https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/Diagramme_Activite_Ajout_Nouveau_Jeu.svg)
 - [Visualisation de la liste de recommandation](https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/Diagramme_Activite_Afficher_Recommendantions.svg)
