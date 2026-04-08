@@ -1,6 +1,20 @@
 - [Accueil](https://github.com/Latr21/VAPEUR/wiki)
-- [Diagrammes](https://github.com/Latr21/VAPEUR/wiki/Diagrammes)
-   - [Diagrammes de Cas d'utilisation](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-Cas-d'Utilisation)
-   - [Diagrammes de Classe](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-classe)
-   - [Diagramme Entité-Relation](https://github.com/Latr21/VAPEUR/wiki/Diagramme-Entit%C3%A9%E2%80%90Relation)
-- [Maquettes](https://github.com/Latr21/VAPEUR/wiki/Maquette)
+
+<details>
+<summary>Diagrammes</summary>
+
+
+  - [Diagrammes de Cas d'utilisation](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-Cas-d'Utilisation)
+  - [Diagrammes de Classe](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-classe)
+  - [Diagramme Entité-Relation](https://github.com/Latr21/VAPEUR/wiki/Diagramme-Entit%C3%A9%E2%80%90Relation)
+
+</details>
+
+<details>
+<summary>Maquettes</summary>
+
+  - [Zoning de Vapeur](https://github.com/Latr21/VAPEUR/blob/main/maquette/zoning_Vapeur.png)
+  - [Wireframes de Vapeur](https://github.com/Latr21/VAPEUR/blob/main/maquette/wireframe_Vapeur.png)
+  - [Maquettes de Vapeur](https://github.com/Latr21/VAPEUR/blob/main/maquette/maquette_Vapeur.png)
+
+</details>
