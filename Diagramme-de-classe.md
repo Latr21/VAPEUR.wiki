@@ -1,99 +1,78 @@
+[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/diagramme_classe.svg]]
+
 ```mermaid
 classDiagram
 direction TB
 
-    class Game {
-        -String name
-        -String thumbnail
-        -String description
-        -Float price
-        -Date release_date
-        -List~Success~ successes
-        -List~Tag~ tags
-        -List~Comment~ comments
-        +getComments() List~Comment~
-    }
+class User {
 
-    class Community {
-        -String name
-        -List~User~ subscribers
-    }
+  - String pseudo
+  - String email
+  - String password
+  - String biography
+  - int age
+  + login()
+  + logout()
+}
 
-    class Tag {
-        -String label
-    }
+class Game {
+  -String name
+  -String thumbnail
+  -String description
+  -Float price
+  -Date release_date
+  +getComments()
+}
 
-    class Library {
-        -List~Game~ games
-        -List~Folder~ folders
-        +filter(String criteria)
-        +addFolder(String folder_name)
-    }
+class Comment {
+  - String content
+  - String author
+  - Date post_date
+  - int upvotes
+  - int downvotes
+  + post()
+  + remove()
+  + upVote()
+  + downVote()
+}
 
-    class Folder {
-        -String name
-        -List~Game~ games
-    }
+class Library {
+  + addGame(Game)
+  + getPlayTime(Game)
+}
 
-    class Shop {
-        -List~Game~ games
-        +filterView(String criteria)
-    }
+class Wishlist {
+  + add(Game)
+  + remove(Game)
+}
 
-    class User {
-        -String pseudo
-        -String email
-        -String password
-        -String biography
-    }
+class Basket {
+  - float total_amount
+  + add(Game)
+  + remove(Game)
+  + checkout()
+}
 
-    class Activity {
-        -List~Game~ last_played_games
-        -List~Game~ most_played_games
-        -List~Success~ unlocked_successes
-    }
+class Success {
+  - String name
+  - String description
+  - boolean unlocked
+}
 
-    class Basket {
-        -List~Game~ games
-        -Float total_amount
-        +add(Game game)
-        +remove(Game game)
-        +checkout()
-    }
+class Category {
+  - String name
+}
 
-    class Success {
-        -String name
-        -String description
-        -Boolean isUnlocked
-        +unlock()
-    }
+User "1" *-- "1" Library : possède
+User "1" *-- "1" Wishlist : gère
+User "1" -- "1" Basket : utilise
+User "1" --> "*" Comment : rédige
 
-    class Comment {
-        -String text
-        -User author
-        -Date post_date
-        +post()
-        +remove()
-        +upVote()
-        +downVote()
-    }
+Library "1" o-- "*" Game : contient
+Wishlist "1" o-- "*" Game : contient
+Basket "1" o-- "*" Game : contient
 
-    %% Relations
-    Shop o-- Game : proposes
-    Game *-- Comment : contains
-    Game o-- Tag : categorized by
-    Game *-- Success : defines
-    
-    User *-- Activity : has
-    User *-- Basket : has
-    User *-- Library : possesses
-    
-    Community o-- User : groups
-    
-    Library *-- Folder : organizes
-    Library o-- Game : contains
-    Folder o-- Game : contains
-    
-    Basket o-- Game : contains
-    Comment --> User : written by
+Game "1" o-- "*" Comment : reçoit
+Game "*" o-- "*" Category : appartient à
+Game "1" *-- "*" Success : propose
 ```
