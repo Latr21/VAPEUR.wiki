@@ -1,0 +1,1 @@
+[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/architecture.svg]]
