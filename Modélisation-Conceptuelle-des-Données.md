@@ -1,1 +1,1 @@
-[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/MCD.svg]]
+[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/mcd-diagrams/MCD.svg]]
