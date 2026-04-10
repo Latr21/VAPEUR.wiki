@@ -1,4 +1,4 @@
-**## Acteurs** 
+**## ACTEURS** 
 
 **Équipe de développement :**
 
