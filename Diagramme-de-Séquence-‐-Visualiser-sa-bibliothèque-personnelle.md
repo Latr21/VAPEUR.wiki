@@ -1,1 +1,1 @@
-[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/diagramme%20de%20s%C3%A9quence/acces_bibliotheque.svg]]
+[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/sequence-diagrams/acces_bibliotheque.svg]]
