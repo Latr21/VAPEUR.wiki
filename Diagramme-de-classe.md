@@ -1,4 +1,4 @@
-[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/diagramme_classe.svg]]
+[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/class-diagrams/diagramme_classe.svg]]
 
 ```mermaid
 classDiagram
