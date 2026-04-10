@@ -1,1 +1,1 @@
-[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/diagramme%20de%20s%C3%A9quence/FicheDetailleeJeu%201.svg]]
+[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/sequence-diagrams/FicheDetailleeJeu%201.svg]]
