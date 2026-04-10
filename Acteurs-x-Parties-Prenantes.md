@@ -16,9 +16,9 @@ Administrateurs de base de données
 
 Utilisateurs finaux
 
-## **PARTIES PRENANTES**
+**PARTIES PRENANTES**
 
-**Les utilisateurs : **principale partie prenante car l’application est conçue pour répondre à leurs besoins.
+**Les utilisateurs :** principale partie prenante car l’application est conçue pour répondre à leurs besoins.
 
 **Les studios ou éditeurs de jeux :** représentent les fournisseurs du contenu proposé sur la plateforme.
 
