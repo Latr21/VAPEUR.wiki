@@ -7,7 +7,6 @@
    - [Diagramme Entité-Relation](https://github.com/Latr21/VAPEUR/wiki/Diagramme-Entit%C3%A9%E2%80%90Relation)
    - [Diagramme de classes](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-classe)
    - [Diagramme de Cas d'Utilisation](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-Cas-d'Utilisation)
-   - [Diagramme de classe](https://github.com/Latr21/VAPEUR/wiki/Diagramme-de-classe)
    - [Diagramme Entité-Relation](https://github.com/Latr21/VAPEUR/wiki/Diagramme-Entit%C3%A9%E2%80%90Relation)
    - [Diagrammes de Séquences](https://github.com/Latr21/VAPEUR/wiki/Diagrammes-de-S%C3%A9quences)
    - [Diagrammes d'activités](https://github.com/Latr21/VAPEUR/wiki/Diagrammes-d'activit%C3%A9)
