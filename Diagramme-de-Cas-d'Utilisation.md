@@ -1,1 +1,1 @@
-[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/diagramme_use_case.svg]]
+[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/usecase-diagrams/diagramme_use_case.svg]]
