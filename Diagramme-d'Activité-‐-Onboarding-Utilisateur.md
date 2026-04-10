@@ -1,1 +1,1 @@
-[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/Diagramme_Activite_Onboarding_Utilisateur.svg]]
+[[https://github.com/Latr21/VAPEUR/blob/main/Docs/diagrammes/activity-diagrams/Diagramme_Activite_Onboarding_Utilisateur.svg]]
